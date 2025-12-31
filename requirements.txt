@@ -1,0 +1,17 @@
+asyncio
+bbpb
+django - picklefield
+dnslib
+html2md
+jsonlight
+jupyter - book
+jupyter - core
+jupyter - server
+netaddr
+pdfkit
+psycopg2
+publicsuffix2
+pycountry
+torf
+ulid - py
+weasyprint
